@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --terracotta: #C45E1A;   /* Primary — Assamese earthen warmth */
+  --amber:      #E8A435;   /* Secondary — jaapi, brass, gold */
+  --forest:     #2D6A4F;   /* Accent — Assam tea gardens */
+  --parchment:  #FBF5EC;   /* Background — old panjika paper */
+  --ink:        #2C1810;   /* Text — dark brown like panjika ink */
+  --sindoor:    #8B1C3E;   /* Festival red */
+  --moon:       #4A7FA5;   /* Purnima blue */
+  --saffron:    #F4813F;   /* Highlight */
+  
+  --background: var(--parchment);
+  --foreground: var(--ink);
 }
 
-@theme inline {
+@theme {
+  --color-terracotta: var(--terracotta);
+  --color-amber: var(--amber);
+  --color-forest: var(--forest);
+  --color-parchment: var(--parchment);
+  --color-ink: var(--ink);
+  --color-sindoor: var(--sindoor);
+  --color-moon: var(--moon);
+  --color-saffron: var(--saffron);
+  
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: var(--font-baloo), var(--font-noto), 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-feature-settings: "kern" 1;
+}
+
+/* Glassmorphism card utility */
+.glass-card {
+  background: rgba(251, 245, 236, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(196, 94, 26, 0.15);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--parchment);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--terracotta);
+  border-radius: 3px;
 }

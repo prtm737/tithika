@@ -1,0 +1,14 @@
+[
+  {"id":1,"name":"বহাগ","english":"Bohaag","gregorianStart":"Apr 14","gregorianEnd":"May 14","season":"গ্ৰীষ্ম (Spring)"},
+  {"id":2,"name":"জেঠ","english":"Jeth","gregorianStart":"May 15","gregorianEnd":"Jun 14","season":"গ্ৰীষ্ম (Summer)"},
+  {"id":3,"name":"আহাৰ","english":"Aahar","gregorianStart":"Jun 15","gregorianEnd":"Jul 15","season":"বৰ্ষা (Monsoon)"},
+  {"id":4,"name":"শাওণ","english":"Saon","gregorianStart":"Jul 16","gregorianEnd":"Aug 15","season":"বৰ্ষা (Monsoon)"},
+  {"id":5,"name":"ভাদ","english":"Bhaad","gregorianStart":"Aug 16","gregorianEnd":"Sep 15","season":"শৰৎ (Autumn)"},
+  {"id":6,"name":"আহিন","english":"Aahin","gregorianStart":"Sep 16","gregorianEnd":"Oct 15","season":"শৰৎ (Autumn)"},
+  {"id":7,"name":"কাতি","english":"Kaati","gregorianStart":"Oct 16","gregorianEnd":"Nov 14","season":"হেমন্ত (Pre-winter)"},
+  {"id":8,"name":"আঘোণ","english":"Aaghon","gregorianStart":"Nov 15","gregorianEnd":"Dec 14","season":"হেমন্ত (Pre-winter)"},
+  {"id":9,"name":"পুহ","english":"Pooh","gregorianStart":"Dec 15","gregorianEnd":"Jan 13","season":"শীত (Winter)"},
+  {"id":10,"name":"মাঘ","english":"Maagh","gregorianStart":"Jan 14","gregorianEnd":"Feb 12","season":"শীত (Winter)"},
+  {"id":11,"name":"ফাগুন","english":"Phagun","gregorianStart":"Feb 13","gregorianEnd":"Mar 14","season":"বসন্ত (Spring)"},
+  {"id":12,"name":"চ'ত","english":"Choit","gregorianStart":"Mar 15","gregorianEnd":"Apr 13","season":"বসন্ত (Spring)"}
+]

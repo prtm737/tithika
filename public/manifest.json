@@ -1,0 +1,22 @@
+{
+  "name": "তিথিকা — Tithika",
+  "short_name": "তিথিকা",
+  "description": "অসমীয়া পঞ্জিকা — Assamese Calendar & Panchang PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF5EC",
+  "theme_color": "#C45E1A",
+  "lang": "as",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

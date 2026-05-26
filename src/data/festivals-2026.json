@@ -1,0 +1,14 @@
+[
+  {"name":"বহাগ বিহু","english":"Bohag Bihu","date":"2026-04-14","endDate":"2026-04-20","type":"major","color":"festival"},
+  {"name":"অমবুবাচী মেলা","english":"Ambubachi Mela","date":"2026-06-22","type":"major","location":"Kamakhya, Guwahati"},
+  {"name":"ৰথযাত্ৰা","english":"Rath Yatra","date":"2026-07-03","type":"major"},
+  {"name":"স্বাধীনতা দিৱস","english":"Independence Day","date":"2026-08-15","type":"national"},
+  {"name":"কৃষ্ণাষ্টমী","english":"Janmashtami","date":"2026-08-16","type":"major"},
+  {"name":"গণেশ চতুৰ্থী","english":"Ganesh Chaturthi","date":"2026-08-27","type":"major"},
+  {"name":"কাতি বিহু","english":"Kaati Bihu","date":"2026-10-18","type":"major"},
+  {"name":"দুৰ্গা পূজা","english":"Durga Puja","date":"2026-10-12","endDate":"2026-10-16","type":"major"},
+  {"name":"দীপাৱলী","english":"Deepawali","date":"2026-11-01","type":"major"},
+  {"name":"মাঘ বিহু","english":"Maagh Bihu","date":"2027-01-14","type":"major"},
+  {"name":"গণতন্ত্ৰ দিৱস","english":"Republic Day","date":"2027-01-26","type":"national"},
+  {"name":"মে ডে","english":"May Day","date":"2026-05-01","type":"national"}
+]
